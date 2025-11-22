@@ -1,0 +1,142 @@
+/* clientes.css */
+
+.contenido-clientes {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.top-buttons {
+    margin-bottom: 15px;
+}
+
+.top-buttons .btn {
+    padding: 8px 14px;
+    border: none;
+    cursor: pointer;
+    margin-right: 5px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.btn-verde { background-color: #28a745; color: #fff; }
+.btn-naranja { background-color: #fd7e14; color: #fff; }
+.btn-amarillo { background-color: #ffc107; color: #000; }
+.btn-blanco { background-color: #fff; color: #000; border: 1px solid #ccc; }
+.btn-editar-cliente { padding: 5px 10px; border-radius: 4px; }
+
+/* CONTROLES SUPERIORES */
+.tabla-controles {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.tabla-controles input,
+.tabla-controles select {
+    padding: 6px;
+}
+
+/* TABLA */
+.tabla-clientes {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabla-clientes th,
+.tabla-clientes td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+.tabla-clientes th {
+    background-color: #fd7e14;
+    color: #fff;
+}
+
+/* PANEL LATERAL */
+.side-panel-clientes {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 400px;
+    height: 100%;
+    background: #fd7e14;
+    box-shadow: -3px 0 5px rgba(0,0,0,0.2);
+    padding: 20px;
+    transition: 0.3s;
+    overflow-y: auto;
+    z-index: 200;
+    color: #fff;
+}
+
+.side-panel-clientes.active {
+    right: 0;
+}
+
+.side-panel-clientes .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.close-panel {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.form-panel label {
+    font-weight: bold;
+}
+
+.form-panel input {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.panel-botones {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Documento (enlace) */
+.tabla-clientes a {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* ======== INPUT FILE BONITO ======== */
+
+/* Oculta el input feo del navegador */
+#input-documento-cliente {
+    display: none;
+}
+
+/* Botón personalizado */
+.label-file {
+    background-color: #fff;
+    color: #000;
+    padding: 10px 15px;
+    border-radius: 6px;
+    display: inline-block;
+    cursor: pointer;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+/* Texto del archivo seleccionado */
+#texto-archivo {
+    display: block;
+    margin-top: 5px;
+    color: #fff;
+    font-size: 14px;
+}

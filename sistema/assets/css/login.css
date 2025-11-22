@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.formulario {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(101, 103, 138, 0.2);
+    width: 100%;
+    max-width: 400px;
+    animation: fadeIn 0.4s ease-in-out;
+    text-align: center;
+}
+
+.logo-taller {
+    width: 80px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.formulario h1 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #333;
+}
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group .icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    font-size: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input::placeholder {
+    color: #aaa;
+}
+
+.input-group input:focus {
+    border-color: #e67e22;
+    box-shadow: 0 0 5px rgba(230,126,34,0.5);
+}
+.eye-container {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.eye-container i {
+    color: #555;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.eye-container i:hover {
+    color: #e67e22;
+}
+.opciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.opciones a {
+    color: #e67e22;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.opciones a:hover {
+    text-decoration: underline;
+}
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #e67e22;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #d35400;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

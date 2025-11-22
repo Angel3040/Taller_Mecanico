@@ -1,0 +1,70 @@
+/* ===========================
+   ESTILOS GENERALES CONTENEDOR
+   =========================== */
+.contenido-config {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Título */
+.titulo-config {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #20e030;
+}
+
+/* ===========================
+   FORMULARIO
+   =========================== */
+.form-config {
+    display: flex;
+    flex-direction: column;
+    background: #bb6d6d;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    gap: 10px;
+}
+
+
+.form-config label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.form-config input,
+.form-config textarea {
+    padding: 10px;
+    border: 1px solid #572626;
+    border-radius: 7px;
+    font-size: 15px;
+    width: 100%;
+}
+
+.form-config textarea {
+    resize: vertical;
+    height: 120px;
+}
+
+/* ===========================
+   BOTÓN GUARDAR
+   =========================== */
+.btn-verde {
+    background: #27ae60;
+    border: none;
+    padding: 12px;
+    color: white;
+    font-size: 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.2s;
+}
+
+.btn-verde:hover {
+    background: #1e874b;
+}
